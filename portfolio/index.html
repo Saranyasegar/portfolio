@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en" style=""><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SARANYA S. // Quantum Flow Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&amp;family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes subtleScale {
+            from { transform: scale(1.05); }
+            to { transform: scale(1); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 1.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+        .animate-subtle-scale {
+            animation: subtleScale 2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+        .glass-card {
+            backdrop-filter: blur(12px);
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .quantum-gradient {
+            background: linear-gradient(180deg, rgba(20, 18, 24, 0) 0%, rgba(20, 18, 24, 1) 100%);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .skill-chip {
+            background: rgba(207, 188, 255, 0.05);
+            border: 1px solid rgba(207, 188, 255, 0.1);
+        }
+    </style>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed-variant": "#4f378a",
+                    "secondary-fixed": "#e9ddff",
+                    "error-container": "#93000a",
+                    "secondary-container": "#4d4465",
+                    "inverse-surface": "#e6e0e9",
+                    "error": "#ffb4ab",
+                    "outline": "#948e9c",
+                    "on-primary-container": "#e0d2ff",
+                    "surface-variant": "#36343a",
+                    "primary": "#cfbcff",
+                    "inverse-on-surface": "#322f35",
+                    "secondary-fixed-dim": "#cdc0e9",
+                    "on-background": "#e6e0e9",
+                    "surface-container-high": "#2b292f",
+                    "on-tertiary-container": "#503d00",
+                    "on-tertiary-fixed": "#241a00",
+                    "surface": "#141218",
+                    "on-error": "#690005",
+                    "tertiary-container": "#c9a74d",
+                    "surface-dim": "#141218",
+                    "on-secondary-fixed": "#1f1635",
+                    "on-tertiary-fixed-variant": "#594400",
+                    "primary-fixed-dim": "#cfbcff",
+                    "primary-fixed": "#e9ddff",
+                    "tertiary": "#e7c365",
+                    "surface-container-lowest": "#0f0d13",
+                    "outline-variant": "#494551",
+                    "on-secondary-fixed-variant": "#4b4263",
+                    "inverse-primary": "#6750a4",
+                    "surface-container": "#211f24",
+                    "on-error-container": "#ffdad6",
+                    "on-primary-fixed": "#22005d",
+                    "surface-tint": "#cfbcff",
+                    "on-primary": "#381e72",
+                    "on-secondary-container": "#bfb2da",
+                    "primary-container": "#6750a4",
+                    "tertiary-fixed": "#ffdf93",
+                    "secondary": "#cdc0e9",
+                    "background": "#141218",
+                    "on-surface": "#e6e0e9",
+                    "tertiary-fixed-dim": "#e7c365",
+                    "on-secondary": "#342b4b",
+                    "on-surface-variant": "#cbc4d2",
+                    "surface-container-highest": "#36343a",
+                    "surface-bright": "#3b383e",
+                    "on-tertiary": "#3e2e00",
+                    "surface-container-low": "#1d1b20"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "sm": "16px",
+                    "lg": "48px",
+                    "container-max": "1440px",
+                    "base": "4px",
+                    "xs": "8px",
+                    "gutter": "24px",
+                    "xl": "80px",
+                    "md": "24px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Sora"],
+                    "body-md": ["Hanken Grotesk"],
+                    "label-sm": ["JetBrains Mono"],
+                    "label-mono": ["JetBrains Mono"],
+                    "display-mobile": ["Sora"],
+                    "display": ["Sora"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "headline-md": ["Sora"]
+            },
+            "fontSize": {
+                    "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "1.2", "fontWeight": "400"}],
+                    "label-mono": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "display-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "display": ["72px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background text-on-background selection:bg-primary selection:text-on-primary">
+<!-- TOP NAV BAR -->
+<nav class="w-full top-0 sticky z-50 bg-background/80 backdrop-blur-md border-b border-outline-variant transition-transform duration-500">
+<div class="flex justify-between items-center h-16 px-md max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md font-bold tracking-tighter text-primary">
+                SARANYA S.
+            </div>
+<div class="hidden md:flex items-center gap-lg">
+<a class="font-label-mono text-label-mono text-primary border-b-2 border-primary pb-1 transition-colors duration-300" href="#projects">ENGINEERING</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors duration-300" href="#education">FOUNDATION</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors duration-300" href="#skills">SYSTEMS</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors duration-300" href="#achievements">AWARDS</a>
+</div>
+<div class="flex items-center gap-md">
+<a href="resume.pdf" target="_blank" class="font-label-mono text-label-sm text-primary border border-primary px-4 py-2 hover:bg-primary/10 transition-all scale-95 active:scale-90 inline-block text-center">
+                    RESUME.PDF
+                </a>
+</div>
+</div>
+</nav>
+<main class="relative min-h-screen">
+<!-- HERO SECTION -->
+<section class="relative min-h-[90vh] flex flex-col justify-center items-center px-md py-xl">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 quantum-gradient pointer-events-none"></div>
+</div>
+<div class="relative z-10 max-w-5xl text-center flex flex-col items-center">
+<h2 class="font-display text-display-mobile md:text-display font-bold text-primary mb-xs tracking-tighter animate-fade-in">SARANYA S</h2><h1 class="font-display text-display mb-sm text-on-background tracking-tighter leading-none animate-fade-in" style="animation-delay: 0.4s">
+                    Full Stack Developer | <span class="text-primary italic">B.Tech CSE</span> Student
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl mb-lg animate-fade-in opacity-0" style="animation-delay: 0.6s; animation-fill-mode: forwards;">
+                    Motivated Computer Science student at Achariya College of Engineering and Technology, specializing in building scalable, high-performance web applications and AI-driven systems.
+                </p>
+<div class="flex flex-wrap justify-center gap-md animate-fade-in opacity-0" style="animation-delay: 0.8s; animation-fill-mode: forwards;">
+<a class="px-xl py-md bg-primary text-on-primary font-label-mono text-label-mono font-bold tracking-widest transition-transform hover:scale-105 active:scale-95" href="#projects">
+                        EXPLORE_WORK
+                    </a>
+<a href="resume.pdf" download="Saranya_S_Resume.pdf" class="px-xl py-md border border-outline text-on-background font-label-mono text-label-mono font-bold tracking-widest glass-card hover:bg-white/5 transition-all inline-block text-center">
+                        DOWNLOAD_RESUME
+                    </a>
+</div>
+</div>
+</section>
+<!-- EDUCATION SECTION -->
+<section class="max-w-container-max mx-auto px-md py-xl border-t border-outline-variant/30" id="education">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-lg items-start"><div class="md:col-span-4 pt-md">
+<h2 class="font-headline-lg text-headline-lg text-on-background mb-xs">ACADEMIC</h2>
+<div class="w-12 h-1 bg-primary mb-md"></div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-3xl">My educational journey and core academic focus areas.</p>
+</div>
+<div class="md:col-span-8 glass-card rounded-xl p-lg border-l-4 border-l-primary h-full" style="--mouse-x: 398.3374938964844px; --mouse-y: 228.4000244140625px;">
+<div class="flex flex-col gap-sm">
+<div class="flex justify-between items-start">
+<h3 class="font-headline-md text-headline-md text-primary uppercase">B.Tech in Computer Science and Engineering</h3>
+<span class="font-label-mono text-label-sm bg-primary/10 text-primary px-3 py-1 rounded-full">CURRENT</span>
+</div>
+<p class="font-body-lg text-body-lg text-on-background">Achariya College of Engineering and Technology</p>
+<div class="mt-md space-y-md border-t border-outline-variant/20 pt-md">
+<p class="font-body-md text-body-md text-on-surface-variant">
+                                Dedicated to mastering core computing principles, algorithm design, and software architecture. Focusing on full-stack development and hardware-software integration through practical engineering projects.
+                            </p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-sm">
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-primary" data-icon="terminal">terminal</span>
+<span class="font-label-mono text-label-sm">SYSTEMS_ARCHITECTURE</span>
+</div>
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-primary" data-icon="hub">hub</span>
+<span class="font-label-mono text-label-sm">ALGORITHMIC_FLOW</span>
+</div>
+</div>
+</div>
+</div>
+</div></div>
+</section>
+<!-- DETAILED PROJECTS SECTION -->
+<section class="py-xl bg-surface-container-low" id="projects">
+<div class="max-w-container-max mx-auto px-md">
+<div class="mb-xl">
+<h2 class="font-display text-display-mobile md:text-headline-lg text-on-background uppercase">ENGINEERING_PROJECTS</h2>
+</div>
+<div class="space-y-xl">
+<!-- Project 1: Buzzivo -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-lg items-center">
+<div class="order-2 md:order-1">
+<p class="font-label-mono text-label-sm text-primary mb-xs">[ PROJECT_01 ]</p>
+<h3 class="font-headline-lg text-headline-lg mb-md">BUZZIVO: SMART ORDER PREDICTION</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-lg">
+                                An integrated AI-powered system designed for modern restaurant environments. It automates order preparation time estimation and triggers real-time pager notifications to customers. 
+                            </p>
+<div class="space-y-md">
+<div class="flex items-start gap-md">
+<span class="material-symbols-outlined text-primary mt-1" data-icon="check_circle">check_circle</span>
+<div>
+<h4 class="font-label-mono text-label-sm text-on-background">AI PREDICTION ENGINE</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Built using React.js and Node.js for seamless forecasting.</p>
+</div>
+</div>
+<div class="flex items-start gap-md">
+<span class="material-symbols-outlined text-primary mt-1" data-icon="router">router</span>
+<div>
+<h4 class="font-label-mono text-label-sm text-on-background">HARDWARE INTEGRATION</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Connected ESP32 microcontrollers for physical pager alerts.</p>
+</div>
+</div>
+</div>
+<div class="flex gap-sm mt-xl">
+<span class="px-3 py-1 glass-card font-label-mono text-[10px] text-primary">REACT.JS</span>
+<span class="px-3 py-1 glass-card font-label-mono text-[10px] text-primary">MONGODB</span>
+<span class="px-3 py-1 glass-card font-label-mono text-[10px] text-primary">ESP32</span>
+</div>
+</div>
+<div class="order-1 md:order-2 glass-card aspect-video rounded-xl overflow-hidden group"><div class="relative w-full h-full group">
+<!-- Browser Header Mockup -->
+<div class="absolute top-0 left-0 right-0 h-6 bg-surface-container-high border-b border-outline-variant/30 flex items-center px-3 gap-1.5 z-10">
+<div class="w-2 h-2 rounded-full bg-error/40"></div>
+<div class="w-2 h-2 rounded-full bg-tertiary/40"></div>
+<div class="w-2 h-2 rounded-full bg-primary/40"></div>
+</div>
+<!-- Image Content -->
+<div class="pt-6 w-full h-full overflow-hidden">
+<img alt="Buzzivo Interface" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVFcf_k8eJcidD7HfgB_Qop4YGgfrtAea5vJvrcbd-ts5d0-VQ4KKdCwjAshvIrcn_LrhD2EfX4wZ-bJAyBLywSSL2CkGGXKcqHTWAB2PDGZdJrCOzDXa5VFB53whAH8fA974ll8obcQEx0qiFcppSCAVH_tFRepeXXjBFS3T5ls5bl8TIZo4eAn0CQaCibq1icydX19-Bws83lZaHmAlhBecRnhcoG5hkLJVddhGM_tJs7dubRXE1GNY8a4pdGeHNT4fxk2UDjHE"/>
+</div>
+<!-- Subtle Overlay for Depth -->
+<div class="absolute inset-0 pointer-events-none border border-white/5 rounded-xl"></div>
+</div></div>
+</div>
+<!-- Project 2: Codetraxora -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-lg items-center border-t border-outline-variant/20 pt-xl">
+<div class="glass-card aspect-video rounded-xl overflow-hidden group">
+<div class="relative w-full h-full group">
+<!-- Browser Header Mockup -->
+<div class="absolute top-0 left-0 right-0 h-6 bg-surface-container-high border-b border-outline-variant/30 flex items-center px-3 gap-1.5 z-10">
+<div class="w-2 h-2 rounded-full bg-error/40"></div>
+<div class="w-2 h-2 rounded-full bg-tertiary/40"></div>
+<div class="w-2 h-2 rounded-full bg-primary/40"></div>
+</div>
+<!-- Image Content -->
+<div class="pt-6 w-full h-full overflow-hidden">
+<img alt="Codetraxora Dashboard" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJ1tDBu12AUcPeTAZlSorO4o8qMZO7FK5MC9WCvd1WTscDlBwwX9cOHsq74ovxsHkkmftwRfr5OEYwcI5E-HZSIuTSIViFSJINJvFhxglX95miEexhEu0IocRgMvWLvfOvZkHMtq5IyhZmmcc6Xags37xIMXaHaDMPm9j0Hco9IgNI_8ttBPZRxbzX1E5gfuOVeZwIb7aHPKRe3_Cm-kXS3ZB6nwfl2QNf4URYOtEREXXVetPzoyaXIxmn9lVFik8hZT4cX1ZF2_E"/>
+</div>
+<!-- Subtle Overlay for Depth -->
+<div class="absolute inset-0 pointer-events-none border border-white/5 rounded-xl"></div>
+</div>
+</div>
+<div>
+<p class="font-label-mono text-label-sm text-primary mb-xs">[ PROJECT_02 ]</p>
+<h3 class="font-headline-lg text-headline-lg mb-md">CODETRAXORA: IOT FIRMWARE DEPLOYMENT</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-lg">
+                                A centralized deployment framework designed to streamline the lifecycle of IoT devices. It provides a robust environment for remote firmware compilation and management across distributed fleets.
+                            </p>
+<div class="space-y-md">
+<div class="flex items-start gap-md">
+<span class="material-symbols-outlined text-primary mt-1" data-icon="developer_board">developer_board</span>
+<div>
+<h4 class="font-label-mono text-label-sm text-on-background">UNIVERSAL UPLOADER</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Supports over-the-air (OTA) updates for ESP32 and ESP8266 boards.</p>
+</div>
+</div>
+<div class="flex items-start gap-md">
+<span class="material-symbols-outlined text-primary mt-1" data-icon="cloud_sync">cloud_sync</span>
+<div>
+<h4 class="font-label-mono text-label-sm text-on-background">CI/CD FOR HARDWARE</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Automated compilation pipelines for embedded C++ environments.</p>
+</div>
+</div>
+</div>
+<div class="flex gap-sm mt-xl">
+<span class="px-3 py-1 glass-card font-label-mono text-[10px] text-primary">C++</span>
+<span class="px-3 py-1 glass-card font-label-mono text-[10px] text-primary">NODE.JS</span>
+<span class="px-3 py-1 glass-card font-label-mono text-[10px] text-primary">IOT</span>
+</div>
+</div>
+</div>
+<!-- Project 3: Compafix -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-lg items-center border-t border-outline-variant/20 pt-xl">
+<div class="order-2 md:order-1">
+<p class="font-label-mono text-label-sm text-primary mb-xs">[ PROJECT_03 ]</p>
+<h3 class="font-headline-lg text-headline-lg mb-md">COMAPRIX: AI PRODUCT COMPARISON</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-lg">A cross-platform web application that leverages AI to simplify online shopping. It intelligently matches products across different marketplaces to find the best value for users.</p>
+<div class="space-y-md">
+<div class="flex items-start gap-md">
+<span class="material-symbols-outlined text-primary mt-1" data-icon="insights">insights</span>
+<div>
+<h4 class="font-label-mono text-label-sm text-on-background">SMART MATCHING</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Natural language processing to identify identical items across vendors.</p>
+</div>
+</div>
+<div class="flex items-start gap-md">
+<span class="material-symbols-outlined text-primary mt-1" data-icon="bar_chart">bar_chart</span>
+<div>
+<h4 class="font-label-mono text-label-sm text-on-background">PRICE TRACKING</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Historical data visualization using Power BI and custom analytics.</p>
+</div>
+</div>
+</div>
+<div class="flex gap-sm mt-xl">
+<span class="px-3 py-1 glass-card font-label-mono text-[10px] text-primary">PYTHON</span>
+<span class="px-3 py-1 glass-card font-label-mono text-[10px] text-primary">NLP</span>
+<span class="px-3 py-1 glass-card font-label-mono text-[10px] text-primary" style="--mouse-x: 4.8000030517578125px; --mouse-y: 11.39990234375px;">POWER BI</span>
+</div>
+</div>
+<div class="order-1 md:order-2 glass-card aspect-video rounded-xl overflow-hidden group" style="--mouse-x: 17px; --mouse-y: 151.599853515625px;">
+<img alt="Comaprix Visuals" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDg4xEFeZcfxKzy53HZ2b6Kv5mxaWR00DObboNVebxsYcPU6TI7s7BbOgz_FNhXZzLrGKpbj_pC666ug2zw6n1olHD_gshno2a6u4YoVq6ErlRkAGY39c2YpRmVtZklMXx2Cjevuk9ScHr2GUJqom1mkxCWYr1o3qwjyfH-aXYUEmfg7oNZ3rNk7J_Vo2kvayygr-9W2_7mDXSF4C2gh0ym7qmHYqfauHzJgSYZalUqYRDN-vNFODwv-3PBHX3skWfX7cs1ccoJfBI"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SKILLS SECTION -->
+<section class="max-w-container-max mx-auto px-md py-xl" id="skills">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-lg">
+<div class="md:col-span-4">
+<h2 class="font-headline-lg text-headline-lg text-on-background mb-sm">SKILLS_MATRIX</h2>
+<div class="w-12 h-1 bg-primary mb-md"></div>
+<p class="font-body-md text-body-md text-on-surface-variant">A comprehensive breakdown of my engineering capabilities and professional attributes.</p>
+</div>
+<div class="md:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-md">
+<!-- Technical Skills -->
+<div class="glass-card p-lg rounded-xl" style="--mouse-x: 0.337493896484375px; --mouse-y: 309.199951171875px;"><div class="flex items-center gap-xs mb-md"><span class="material-symbols-outlined text-primary">code</span><h3 class="font-label-mono text-label-mono text-on-background uppercase">Technical Skills</h3></div><div class="space-y-md"><div><p class="font-label-mono text-[10px] text-outline mb-xs">LANGUAGES</p><div class="flex flex-wrap gap-xs"><span class="skill-chip px-2 py-1 rounded font-label-mono text-[11px]">PYTHON</span><span class="skill-chip px-2 py-1 rounded font-label-mono text-[11px]">HTML</span><span class="skill-chip px-2 py-1 rounded font-label-mono text-[11px]">CSS</span><span class="skill-chip px-2 py-1 rounded font-label-mono text-[11px]">JAVA</span></div></div><div><p class="font-label-mono text-[10px] text-outline mb-xs">FRAMEWORKS &amp; LIBRARIES</p><div class="flex flex-wrap gap-xs"><span class="skill-chip px-2 py-1 rounded font-label-mono text-[11px]">REACT.JS</span><span class="skill-chip px-2 py-1 rounded font-label-mono text-[11px]">NODE.JS</span></div></div><div><p class="font-label-mono text-[10px] text-outline mb-xs">DATABASES</p><div class="flex flex-wrap gap-xs"><span class="skill-chip px-2 py-1 rounded font-label-mono text-[11px]">SQL</span><span class="skill-chip px-2 py-1 rounded font-label-mono text-[11px]">MONGODB</span></div></div><div><p class="font-label-mono text-[10px] text-outline mb-xs">TOOLS</p><div class="flex flex-wrap gap-xs"><span class="skill-chip px-2 py-1 rounded font-label-mono text-[11px]">GITHUB</span><span class="skill-chip px-2 py-1 rounded font-label-mono text-[11px]">POWER BI</span><span class="skill-chip px-2 py-1 rounded font-label-mono text-[11px]">VERCEL</span></div></div><div><p class="font-label-mono text-[10px] text-outline mb-xs">AREAS OF INTEREST</p><div class="flex flex-wrap gap-xs"><span class="skill-chip px-2 py-1 rounded font-label-mono text-[11px]">FULL STACK DEVELOPMENT</span><span class="skill-chip px-2 py-1 rounded font-label-mono text-[11px]">FRONTEND DEVELOPMENT</span></div></div></div></div>
+<!-- Soft Skills -->
+<div class="glass-card p-lg rounded-xl" style="--mouse-x: 382.67498779296875px; --mouse-y: 209.199951171875px;">
+<div class="flex items-center gap-xs mb-md">
+<span class="material-symbols-outlined text-primary" data-icon="groups">groups</span>
+<h3 class="font-label-mono text-label-mono text-on-background uppercase">Soft Skills</h3>
+</div>
+<div class="space-y-md">
+<div class="flex flex-col gap-sm">
+<div class="flex items-center gap-sm">
+<div class="w-1.5 h-1.5 rounded-full bg-primary/40"></div>
+<span class="font-body-md text-body-md text-on-surface-variant">Team Collaboration</span>
+</div>
+<div class="flex items-center gap-sm">
+<div class="w-1.5 h-1.5 rounded-full bg-primary/40"></div>
+<span class="font-body-md text-body-md text-on-surface-variant">Problem Solving</span>
+</div>
+<div class="flex items-center gap-sm">
+<div class="w-1.5 h-1.5 rounded-full bg-primary/40"></div>
+<span class="font-body-md text-body-md text-on-surface-variant">Technical Communication</span>
+</div>
+<div class="flex items-center gap-sm">
+<div class="w-1.5 h-1.5 rounded-full bg-primary/40"></div>
+<span class="font-body-md text-body-md text-on-surface-variant">Adaptive Learning</span>
+</div>
+<div class="flex items-center gap-sm">
+<div class="w-1.5 h-1.5 rounded-full bg-primary/40"></div>
+<span class="font-body-md text-body-md text-on-surface-variant">Systematic Analysis</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ACHIEVEMENTS SECTION -->
+<section class="max-w-container-max mx-auto px-md py-xl border-t border-outline-variant/30" id="achievements">
+<h2 class="font-headline-lg text-headline-lg text-on-background mb-lg text-center uppercase tracking-widest">Achievements &amp; Certifications</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<div class="glass-card p-lg rounded-xl flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary text-4xl mb-md" data-icon="workspace_premium">workspace_premium</span>
+<h3 class="font-headline-md text-headline-md mb-xs text-primary">NPTEL Certificate</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Successfully completed specialized coursework in computer science principles via NPTEL platform.</p>
+</div>
+<div class="glass-card p-lg rounded-xl flex flex-col items-center text-center" style="--mouse-x: 209.33749389648438px; --mouse-y: 279.19970703125px;">
+<span class="material-symbols-outlined text-primary text-4xl mb-md" data-icon="trophy">trophy</span>
+<h3 class="font-headline-md text-headline-md mb-xs text-primary">Project Expo Winner</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Recognized for outstanding innovation and engineering excellence at the inter-college project exposition.</p>
+</div>
+<div class="glass-card p-lg rounded-xl flex flex-col items-center text-center" style="--mouse-x: 80.67498779296875px; --mouse-y: 121.19970703125px;">
+<span class="material-symbols-outlined text-primary text-4xl mb-md" data-icon="military_tech">military_tech</span>
+<h3 class="font-headline-md text-headline-md mb-xs text-primary">Technical Placement</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Consistent top placement in internal engineering assessments and coding competitions.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- FOOTER -->
+<footer class="w-full py-lg bg-surface-container-lowest border-t border-outline-variant">
+<div class="flex flex-col md:flex-row justify-between items-center px-md max-w-container-max mx-auto gap-md">
+<div class="font-label-mono text-label-mono text-on-surface-variant uppercase">
+                © 2024 SARANYA S. // ALL RIGHTS RESERVED
+            </div>
+<div class="flex gap-lg">
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary underline decoration-2 transition-opacity duration-300" href="https://github.com/saranya-s">GIT_HUB</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary underline decoration-2 transition-opacity duration-300" href="https://linkedin.com/in/saranya-s">LINKED_IN</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary underline decoration-2 transition-opacity duration-300" href="#">STACK_OVERFLOW</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary underline decoration-2 transition-opacity duration-300" href="#">DOCS</a>
+</div>
+</div>
+</footer>
+<!-- INTERACTION SCRIPT -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const nav = document.querySelector('nav');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    nav.classList.add('bg-background/90', 'backdrop-blur-lg');
+                } else {
+                    nav.classList.remove('bg-background/90', 'backdrop-blur-lg');
+                }
+            });
+
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+
+            const cards = document.querySelectorAll('.glass-card');
+            cards.forEach(card => {
+                card.addEventListener('mousemove', (e) => {
+                    const rect = card.getBoundingClientRect();
+                    const x = e.clientX - rect.left;
+                    const y = e.clientY - rect.top;
+                    card.style.setProperty('--mouse-x', `${x}px`);
+                    card.style.setProperty('--mouse-y', `${y}px`);
+                });
+            });
+        });
+    </script>
+</body></html>
